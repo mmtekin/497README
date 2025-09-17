@@ -42,7 +42,7 @@ Target users:
 ---
 
 ## Architecture
-![System flow from ATP CSV to CLI prediction](architecture.png)
+![System flow from ATP CSV to CLI prediction](architectureDiagram.png)
 
 ---
 
